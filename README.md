@@ -9,7 +9,7 @@
 ## 📌 Project Overview
 An end-to-end computer vision project that classifies chest X-ray images as **Normal** or **Pneumonia**. This project is built with a strict focus on MLOps best practices, featuring a highly modular object-oriented architecture, experiment tracking, and a deployed web interface.
 
-**Live Application:** [Link to your Streamlit Cloud app here]
+**Live Application:** [https://end-to-end-chest-x-ray-pneumonia-classification-fnuy5y9tjmvlvp.streamlit.app/]
 
 ## 🏗️ System Architecture & Modularity
 Unlike standard Jupyter Notebook experiments, this codebase is structured for production environments. It separates data ingestion, model architecture, training orchestrations, and web deployment into independent, scalable components.
